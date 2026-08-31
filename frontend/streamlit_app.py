@@ -135,6 +135,12 @@ if investigate_clicked:
         tx_id = transaction_payload.get("transaction_id")
         tx_data = transaction_payload.get("transaction")
 
+        payload = {
+                "transaction_id": tx_id,
+                "transaction": tx_data,
+                "language": language
+            }
+
         if not tx_id or not tx_data:
             st.sidebar.error("JSON must contain 'transaction_id' and 'transaction' keys.")
         else:
@@ -142,10 +148,17 @@ if investigate_clicked:
                 try:
                     response = requests.post(
                         f"{API_BASE_URL}/investigate",
-                        json={"transaction_id": tx_id, "transaction": tx_data, "language": language},
+                        json=payload,
                         headers=HEADERS,
                         timeout=60
                     )
+                    st.write("Request payload:")
+                    st.json(payload)
+
+                    st.write("Status:", response.status_code)
+                    st.write("Backend response:")
+                    st.code(response.text)
+
                     response.raise_for_status()
                     st.session_state.result = response.json()
                     st.session_state.transaction_id = tx_id
