@@ -1,0 +1,1502 @@
+[
+  {
+    "id": "case_54132",
+    "text": "Confirmed fraud case \u2014 Amount: $44.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_495177",
+    "text": "Confirmed fraud case \u2014 Amount: $39.47, Product type: C, Card network: visa, Card type: credit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_79506",
+    "text": "Confirmed fraud case \u2014 Amount: $31.48, Product type: C, Card network: mastercard, Card type: debit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_313170",
+    "text": "Confirmed fraud case \u2014 Amount: $21.99, Product type: C, Card network: mastercard, Card type: credit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_526937",
+    "text": "Confirmed fraud case \u2014 Amount: $59.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_152055",
+    "text": "Confirmed fraud case \u2014 Amount: $66.46, Product type: C, Card network: visa, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_487965",
+    "text": "Confirmed fraud case \u2014 Amount: $54.29, Product type: C, Card network: visa, Card type: credit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_535512",
+    "text": "Confirmed fraud case \u2014 Amount: $994.00, Product type: W, Card network: visa, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_283118",
+    "text": "Confirmed fraud case \u2014 Amount: $30.81, Product type: C, Card network: visa, Card type: debit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_547824",
+    "text": "Confirmed fraud case \u2014 Amount: $54.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_550194",
+    "text": "Confirmed fraud case \u2014 Amount: $22.01, Product type: C, Card network: mastercard, Card type: debit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_18416",
+    "text": "Confirmed fraud case \u2014 Amount: $12.57, Product type: C, Card network: visa, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_325180",
+    "text": "Confirmed fraud case \u2014 Amount: $123.26, Product type: C, Card network: mastercard, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_357148",
+    "text": "Confirmed fraud case \u2014 Amount: $25.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_461568",
+    "text": "Confirmed fraud case \u2014 Amount: $120.75, Product type: C, Card network: mastercard, Card type: debit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_504125",
+    "text": "Confirmed fraud case \u2014 Amount: $81.77, Product type: C, Card network: mastercard, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_100971",
+    "text": "Confirmed fraud case \u2014 Amount: $100.00, Product type: H, Card network: mastercard, Card type: debit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_87402",
+    "text": "Confirmed fraud case \u2014 Amount: $35.91, Product type: C, Card network: visa, Card type: credit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_476432",
+    "text": "Confirmed fraud case \u2014 Amount: $58.90, Product type: C, Card network: mastercard, Card type: debit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_491862",
+    "text": "Confirmed fraud case \u2014 Amount: $437.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_149159",
+    "text": "Confirmed fraud case \u2014 Amount: $56.43, Product type: C, Card network: visa, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_401091",
+    "text": "Confirmed fraud case \u2014 Amount: $16.43, Product type: C, Card network: visa, Card type: debit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_236365",
+    "text": "Confirmed fraud case \u2014 Amount: $10.88, Product type: C, Card network: visa, Card type: debit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_417080",
+    "text": "Confirmed fraud case \u2014 Amount: $141.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_136796",
+    "text": "Confirmed fraud case \u2014 Amount: $150.00, Product type: H, Card network: visa, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_583637",
+    "text": "Confirmed fraud case \u2014 Amount: $70.70, Product type: C, Card network: mastercard, Card type: debit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_247797",
+    "text": "Confirmed fraud case \u2014 Amount: $9.06, Product type: C, Card network: mastercard, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_219060",
+    "text": "Confirmed fraud case \u2014 Amount: $300.00, Product type: H, Card network: visa, Card type: debit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_235611",
+    "text": "Confirmed fraud case \u2014 Amount: $8.46, Product type: C, Card network: mastercard, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_357163",
+    "text": "Confirmed fraud case \u2014 Amount: $480.00, Product type: W, Card network: visa, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_386087",
+    "text": "Confirmed fraud case \u2014 Amount: $49.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_155027",
+    "text": "Confirmed fraud case \u2014 Amount: $44.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_74294",
+    "text": "Confirmed fraud case \u2014 Amount: $61.56, Product type: C, Card network: visa, Card type: credit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_135244",
+    "text": "Confirmed fraud case \u2014 Amount: $27.98, Product type: C, Card network: visa, Card type: debit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_474511",
+    "text": "Confirmed fraud case \u2014 Amount: $53.95, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_232569",
+    "text": "Confirmed fraud case \u2014 Amount: $117.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_351422",
+    "text": "Confirmed fraud case \u2014 Amount: $150.00, Product type: H, Card network: visa, Card type: debit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_255474",
+    "text": "Confirmed fraud case \u2014 Amount: $17.75, Product type: C, Card network: visa, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_196965",
+    "text": "Confirmed fraud case \u2014 Amount: $200.00, Product type: H, Card network: visa, Card type: debit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_34133",
+    "text": "Confirmed fraud case \u2014 Amount: $150.00, Product type: H, Card network: mastercard, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_186043",
+    "text": "Confirmed fraud case \u2014 Amount: $117.00, Product type: W, Card network: visa, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_572022",
+    "text": "Confirmed fraud case \u2014 Amount: $171.00, Product type: W, Card network: mastercard, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_235066",
+    "text": "Confirmed fraud case \u2014 Amount: $130.50, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_64414",
+    "text": "Confirmed fraud case \u2014 Amount: $15.74, Product type: C, Card network: mastercard, Card type: credit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_479285",
+    "text": "Confirmed fraud case \u2014 Amount: $49.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_220777",
+    "text": "Confirmed fraud case \u2014 Amount: $19.33, Product type: C, Card network: visa, Card type: credit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_173991",
+    "text": "Confirmed fraud case \u2014 Amount: $85.12, Product type: C, Card network: visa, Card type: debit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_262899",
+    "text": "Confirmed fraud case \u2014 Amount: $14.72, Product type: C, Card network: visa, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_73107",
+    "text": "Confirmed fraud case \u2014 Amount: $97.48, Product type: C, Card network: visa, Card type: debit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_273586",
+    "text": "Confirmed fraud case \u2014 Amount: $150.00, Product type: R, Card network: visa, Card type: credit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_376748",
+    "text": "Confirmed fraud case \u2014 Amount: $300.00, Product type: H, Card network: visa, Card type: debit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_311353",
+    "text": "Confirmed fraud case \u2014 Amount: $150.00, Product type: R, Card network: visa, Card type: debit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_568668",
+    "text": "Confirmed fraud case \u2014 Amount: $47.95, Product type: W, Card network: mastercard, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_327801",
+    "text": "Confirmed fraud case \u2014 Amount: $39.00, Product type: W, Card network: mastercard, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_204247",
+    "text": "Confirmed fraud case \u2014 Amount: $77.00, Product type: W, Card network: visa, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_399911",
+    "text": "Confirmed fraud case \u2014 Amount: $87.00, Product type: W, Card network: visa, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_56129",
+    "text": "Confirmed fraud case \u2014 Amount: $31.19, Product type: C, Card network: visa, Card type: debit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_168549",
+    "text": "Confirmed fraud case \u2014 Amount: $171.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_298494",
+    "text": "Confirmed fraud case \u2014 Amount: $41.57, Product type: C, Card network: mastercard, Card type: debit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_414653",
+    "text": "Confirmed fraud case \u2014 Amount: $29.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_298558",
+    "text": "Confirmed fraud case \u2014 Amount: $25.74, Product type: C, Card network: visa, Card type: debit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_440417",
+    "text": "Confirmed fraud case \u2014 Amount: $46.11, Product type: C, Card network: visa, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_196614",
+    "text": "Confirmed fraud case \u2014 Amount: $35.80, Product type: C, Card network: visa, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_239348",
+    "text": "Confirmed fraud case \u2014 Amount: $475.00, Product type: W, Card network: visa, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_477877",
+    "text": "Confirmed fraud case \u2014 Amount: $10.82, Product type: C, Card network: mastercard, Card type: debit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_283099",
+    "text": "Confirmed fraud case \u2014 Amount: $30.81, Product type: C, Card network: mastercard, Card type: debit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_364657",
+    "text": "Confirmed fraud case \u2014 Amount: $117.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_324260",
+    "text": "Confirmed fraud case \u2014 Amount: $13.84, Product type: C, Card network: visa, Card type: debit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_499784",
+    "text": "Confirmed fraud case \u2014 Amount: $403.00, Product type: W, Card network: discover, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_190533",
+    "text": "Confirmed fraud case \u2014 Amount: $100.00, Product type: H, Card network: visa, Card type: debit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_155621",
+    "text": "Confirmed fraud case \u2014 Amount: $59.00, Product type: W, Card network: mastercard, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_182468",
+    "text": "Confirmed fraud case \u2014 Amount: $87.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_497625",
+    "text": "Confirmed fraud case \u2014 Amount: $47.22, Product type: C, Card network: visa, Card type: credit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_159507",
+    "text": "Confirmed fraud case \u2014 Amount: $8.86, Product type: C, Card network: mastercard, Card type: debit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_298486",
+    "text": "Confirmed fraud case \u2014 Amount: $41.57, Product type: C, Card network: mastercard, Card type: debit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_378770",
+    "text": "Confirmed fraud case \u2014 Amount: $445.00, Product type: W, Card network: mastercard, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_425322",
+    "text": "Confirmed fraud case \u2014 Amount: $213.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_469191",
+    "text": "Confirmed fraud case \u2014 Amount: $325.00, Product type: R, Card network: american express, Card type: credit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_581914",
+    "text": "Confirmed fraud case \u2014 Amount: $117.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_505813",
+    "text": "Confirmed fraud case \u2014 Amount: $24.22, Product type: C, Card network: mastercard, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_401894",
+    "text": "Confirmed fraud case \u2014 Amount: $29.18, Product type: C, Card network: visa, Card type: debit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_227142",
+    "text": "Confirmed fraud case \u2014 Amount: $77.34, Product type: C, Card network: visa, Card type: debit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_505819",
+    "text": "Confirmed fraud case \u2014 Amount: $200.00, Product type: H, Card network: visa, Card type: debit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_176136",
+    "text": "Confirmed fraud case \u2014 Amount: $73.50, Product type: W, Card network: mastercard, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_182186",
+    "text": "Confirmed fraud case \u2014 Amount: $1541.00, Product type: W, Card network: visa, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_262549",
+    "text": "Confirmed fraud case \u2014 Amount: $100.00, Product type: R, Card network: visa, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_27916",
+    "text": "Confirmed fraud case \u2014 Amount: $15.00, Product type: S, Card network: visa, Card type: debit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_343548",
+    "text": "Confirmed fraud case \u2014 Amount: $250.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_428430",
+    "text": "Confirmed fraud case \u2014 Amount: $153.95, Product type: C, Card network: visa, Card type: credit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_329676",
+    "text": "Confirmed fraud case \u2014 Amount: $25.00, Product type: W, Card network: mastercard, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_46144",
+    "text": "Confirmed fraud case \u2014 Amount: $90.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_12611",
+    "text": "Confirmed fraud case \u2014 Amount: $37.22, Product type: C, Card network: mastercard, Card type: credit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_141586",
+    "text": "Confirmed fraud case \u2014 Amount: $55.95, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_326091",
+    "text": "Confirmed fraud case \u2014 Amount: $335.00, Product type: W, Card network: discover, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_152029",
+    "text": "Confirmed fraud case \u2014 Amount: $46.76, Product type: C, Card network: visa, Card type: debit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_457003",
+    "text": "Confirmed fraud case \u2014 Amount: $335.00, Product type: W, Card network: visa, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_343763",
+    "text": "Confirmed fraud case \u2014 Amount: $59.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_388378",
+    "text": "Confirmed fraud case \u2014 Amount: $57.04, Product type: C, Card network: visa, Card type: credit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_56223",
+    "text": "Confirmed fraud case \u2014 Amount: $171.00, Product type: W, Card network: mastercard, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_160286",
+    "text": "Confirmed fraud case \u2014 Amount: $57.95, Product type: W, Card network: visa, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_413498",
+    "text": "Confirmed fraud case \u2014 Amount: $834.00, Product type: W, Card network: visa, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_475257",
+    "text": "Confirmed fraud case \u2014 Amount: $24.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_538363",
+    "text": "Confirmed fraud case \u2014 Amount: $150.00, Product type: H, Card network: visa, Card type: credit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_428531",
+    "text": "Confirmed fraud case \u2014 Amount: $226.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_558466",
+    "text": "Confirmed fraud case \u2014 Amount: $250.00, Product type: R, Card network: visa, Card type: debit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_298382",
+    "text": "Confirmed fraud case \u2014 Amount: $97.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_580775",
+    "text": "Confirmed fraud case \u2014 Amount: $75.00, Product type: H, Card network: visa, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_549120",
+    "text": "Confirmed fraud case \u2014 Amount: $100.00, Product type: R, Card network: visa, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_377687",
+    "text": "Confirmed fraud case \u2014 Amount: $106.50, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_179583",
+    "text": "Confirmed fraud case \u2014 Amount: $59.00, Product type: W, Card network: mastercard, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_457128",
+    "text": "Confirmed fraud case \u2014 Amount: $90.00, Product type: S, Card network: discover, Card type: credit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_399531",
+    "text": "Confirmed fraud case \u2014 Amount: $30.21, Product type: C, Card network: visa, Card type: debit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_454026",
+    "text": "Confirmed fraud case \u2014 Amount: $35.97, Product type: C, Card network: mastercard, Card type: debit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_26021",
+    "text": "Confirmed fraud case \u2014 Amount: $300.00, Product type: H, Card network: visa, Card type: debit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_484535",
+    "text": "Confirmed fraud case \u2014 Amount: $55.58, Product type: C, Card network: mastercard, Card type: debit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_442458",
+    "text": "Confirmed fraud case \u2014 Amount: $58.41, Product type: C, Card network: mastercard, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_381281",
+    "text": "Confirmed fraud case \u2014 Amount: $226.00, Product type: W, Card network: mastercard, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_328221",
+    "text": "Confirmed fraud case \u2014 Amount: $554.00, Product type: W, Card network: discover, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_201689",
+    "text": "Confirmed fraud case \u2014 Amount: $117.00, Product type: W, Card network: visa, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_260799",
+    "text": "Confirmed fraud case \u2014 Amount: $75.00, Product type: H, Card network: discover, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_239470",
+    "text": "Confirmed fraud case \u2014 Amount: $39.00, Product type: W, Card network: mastercard, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_355908",
+    "text": "Confirmed fraud case \u2014 Amount: $59.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_79619",
+    "text": "Confirmed fraud case \u2014 Amount: $29.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_393616",
+    "text": "Confirmed fraud case \u2014 Amount: $994.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_251385",
+    "text": "Confirmed fraud case \u2014 Amount: $240.00, Product type: W, Card network: mastercard, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_415236",
+    "text": "Confirmed fraud case \u2014 Amount: $22.96, Product type: C, Card network: mastercard, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_183445",
+    "text": "Confirmed fraud case \u2014 Amount: $26.35, Product type: C, Card network: visa, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_168364",
+    "text": "Confirmed fraud case \u2014 Amount: $300.00, Product type: H, Card network: visa, Card type: debit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_480012",
+    "text": "Confirmed fraud case \u2014 Amount: $8.36, Product type: C, Card network: visa, Card type: debit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_128183",
+    "text": "Confirmed fraud case \u2014 Amount: $23.95, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_180088",
+    "text": "Confirmed fraud case \u2014 Amount: $26.82, Product type: C, Card network: mastercard, Card type: debit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_343850",
+    "text": "Confirmed fraud case \u2014 Amount: $11.54, Product type: C, Card network: mastercard, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_455871",
+    "text": "Confirmed fraud case \u2014 Amount: $77.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_439726",
+    "text": "Confirmed fraud case \u2014 Amount: $60.00, Product type: S, Card network: visa, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_254806",
+    "text": "Confirmed fraud case \u2014 Amount: $9.48, Product type: C, Card network: visa, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_417832",
+    "text": "Confirmed fraud case \u2014 Amount: $20.00, Product type: S, Card network: visa, Card type: debit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_457093",
+    "text": "Confirmed fraud case \u2014 Amount: $50.00, Product type: H, Card network: mastercard, Card type: credit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_463124",
+    "text": "Confirmed fraud case \u2014 Amount: $77.00, Product type: W, Card network: mastercard, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_469670",
+    "text": "Confirmed fraud case \u2014 Amount: $99.60, Product type: C, Card network: visa, Card type: debit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_350130",
+    "text": "Confirmed fraud case \u2014 Amount: $26.71, Product type: C, Card network: mastercard, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_414915",
+    "text": "Confirmed fraud case \u2014 Amount: $15.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_292544",
+    "text": "Confirmed fraud case \u2014 Amount: $100.00, Product type: R, Card network: discover, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_159107",
+    "text": "Confirmed fraud case \u2014 Amount: $7.81, Product type: C, Card network: visa, Card type: debit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_267462",
+    "text": "Confirmed fraud case \u2014 Amount: $57.00, Product type: W, Card network: mastercard, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_281830",
+    "text": "Confirmed fraud case \u2014 Amount: $1651.00, Product type: W, Card network: mastercard, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_541538",
+    "text": "Confirmed fraud case \u2014 Amount: $15.00, Product type: S, Card network: visa, Card type: debit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_539826",
+    "text": "Confirmed fraud case \u2014 Amount: $944.00, Product type: W, Card network: visa, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_344617",
+    "text": "Confirmed fraud case \u2014 Amount: $59.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_448423",
+    "text": "Confirmed fraud case \u2014 Amount: $40.33, Product type: C, Card network: visa, Card type: debit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_440484",
+    "text": "Confirmed fraud case \u2014 Amount: $77.65, Product type: C, Card network: mastercard, Card type: credit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_402878",
+    "text": "Confirmed fraud case \u2014 Amount: $445.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_452623",
+    "text": "Confirmed fraud case \u2014 Amount: $59.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_252713",
+    "text": "Confirmed fraud case \u2014 Amount: $54.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_173439",
+    "text": "Confirmed fraud case \u2014 Amount: $20.00, Product type: S, Card network: american express, Card type: credit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_526415",
+    "text": "Confirmed fraud case \u2014 Amount: $29.00, Product type: W, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_44904",
+    "text": "Confirmed fraud case \u2014 Amount: $26.59, Product type: C, Card network: visa, Card type: debit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_393279",
+    "text": "Confirmed fraud case \u2014 Amount: $75.00, Product type: R, Card network: visa, Card type: credit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_294746",
+    "text": "Confirmed fraud case \u2014 Amount: $15.95, Product type: C, Card network: mastercard, Card type: debit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_497874",
+    "text": "Confirmed fraud case \u2014 Amount: $131.69, Product type: C, Card network: visa, Card type: debit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_115496",
+    "text": "Confirmed fraud case \u2014 Amount: $107.95, Product type: W, Card network: discover, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_458313",
+    "text": "Confirmed fraud case \u2014 Amount: $35.97, Product type: C, Card network: mastercard, Card type: credit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_278912",
+    "text": "Confirmed fraud case \u2014 Amount: $100.00, Product type: H, Card network: visa, Card type: debit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_181657",
+    "text": "Confirmed fraud case \u2014 Amount: $117.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_219940",
+    "text": "Confirmed fraud case \u2014 Amount: $329.99, Product type: W, Card network: mastercard, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_581728",
+    "text": "Confirmed fraud case \u2014 Amount: $150.00, Product type: S, Card network: mastercard, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_512281",
+    "text": "Confirmed fraud case \u2014 Amount: $12.30, Product type: C, Card network: visa, Card type: debit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_443363",
+    "text": "Confirmed fraud case \u2014 Amount: $29.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_576236",
+    "text": "Confirmed fraud case \u2014 Amount: $44.50, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_578385",
+    "text": "Confirmed fraud case \u2014 Amount: $335.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_452614",
+    "text": "Confirmed fraud case \u2014 Amount: $117.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_236505",
+    "text": "Confirmed fraud case \u2014 Amount: $33.53, Product type: C, Card network: visa, Card type: debit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_49282",
+    "text": "Confirmed fraud case \u2014 Amount: $29.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_292314",
+    "text": "Confirmed fraud case \u2014 Amount: $100.00, Product type: R, Card network: discover, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_548134",
+    "text": "Confirmed fraud case \u2014 Amount: $50.00, Product type: H, Card network: visa, Card type: debit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_367325",
+    "text": "Confirmed fraud case \u2014 Amount: $226.00, Product type: W, Card network: visa, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_549159",
+    "text": "Confirmed fraud case \u2014 Amount: $20.00, Product type: S, Card network: visa, Card type: credit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_553377",
+    "text": "Confirmed fraud case \u2014 Amount: $311.95, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_145806",
+    "text": "Confirmed fraud case \u2014 Amount: $42.85, Product type: C, Card network: mastercard, Card type: debit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_381825",
+    "text": "Confirmed fraud case \u2014 Amount: $226.00, Product type: W, Card network: mastercard, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_479116",
+    "text": "Confirmed fraud case \u2014 Amount: $49.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_503120",
+    "text": "Confirmed fraud case \u2014 Amount: $225.00, Product type: R, Card network: american express, Card type: credit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_210730",
+    "text": "Confirmed fraud case \u2014 Amount: $200.00, Product type: H, Card network: mastercard, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_466475",
+    "text": "Confirmed fraud case \u2014 Amount: $114.05, Product type: C, Card network: mastercard, Card type: credit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_276326",
+    "text": "Confirmed fraud case \u2014 Amount: $77.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_386730",
+    "text": "Confirmed fraud case \u2014 Amount: $10.39, Product type: C, Card network: mastercard, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_294672",
+    "text": "Confirmed fraud case \u2014 Amount: $24.77, Product type: C, Card network: visa, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_402924",
+    "text": "Confirmed fraud case \u2014 Amount: $80.00, Product type: C, Card network: visa, Card type: debit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_530717",
+    "text": "Confirmed fraud case \u2014 Amount: $34.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_387035",
+    "text": "Confirmed fraud case \u2014 Amount: $994.00, Product type: W, Card network: visa, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_365363",
+    "text": "Confirmed fraud case \u2014 Amount: $390.00, Product type: W, Card network: visa, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_589859",
+    "text": "Confirmed fraud case \u2014 Amount: $59.00, Product type: W, Card network: mastercard, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_480101",
+    "text": "Confirmed fraud case \u2014 Amount: $117.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_300396",
+    "text": "Confirmed fraud case \u2014 Amount: $107.95, Product type: W, Card network: mastercard, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_414292",
+    "text": "Confirmed fraud case \u2014 Amount: $84.83, Product type: C, Card network: visa, Card type: debit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_306634",
+    "text": "Confirmed fraud case \u2014 Amount: $10.03, Product type: C, Card network: mastercard, Card type: credit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_422766",
+    "text": "Confirmed fraud case \u2014 Amount: $29.88, Product type: C, Card network: visa, Card type: credit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_565675",
+    "text": "Confirmed fraud case \u2014 Amount: $200.00, Product type: R, Card network: visa, Card type: debit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_571479",
+    "text": "Confirmed fraud case \u2014 Amount: $71.93, Product type: C, Card network: mastercard, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_347591",
+    "text": "Confirmed fraud case \u2014 Amount: $1443.75, Product type: W, Card network: visa, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_457038",
+    "text": "Confirmed fraud case \u2014 Amount: $97.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_327911",
+    "text": "Confirmed fraud case \u2014 Amount: $42.41, Product type: C, Card network: mastercard, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_496262",
+    "text": "Confirmed fraud case \u2014 Amount: $36.95, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_407835",
+    "text": "Confirmed fraud case \u2014 Amount: $112.99, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_263043",
+    "text": "Confirmed fraud case \u2014 Amount: $39.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_168742",
+    "text": "Confirmed fraud case \u2014 Amount: $40.36, Product type: C, Card network: mastercard, Card type: debit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_431625",
+    "text": "Confirmed fraud case \u2014 Amount: $86.32, Product type: C, Card network: visa, Card type: debit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_222807",
+    "text": "Confirmed fraud case \u2014 Amount: $280.00, Product type: W, Card network: visa, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_368820",
+    "text": "Confirmed fraud case \u2014 Amount: $350.00, Product type: R, Card network: mastercard, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_566413",
+    "text": "Confirmed fraud case \u2014 Amount: $117.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_452507",
+    "text": "Confirmed fraud case \u2014 Amount: $171.00, Product type: W, Card network: visa, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_510971",
+    "text": "Confirmed fraud case \u2014 Amount: $30.62, Product type: C, Card network: mastercard, Card type: debit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_256254",
+    "text": "Confirmed fraud case \u2014 Amount: $117.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_87673",
+    "text": "Confirmed fraud case \u2014 Amount: $82.95, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_346544",
+    "text": "Confirmed fraud case \u2014 Amount: $60.00, Product type: S, Card network: visa, Card type: debit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_375123",
+    "text": "Confirmed fraud case \u2014 Amount: $42.78, Product type: C, Card network: visa, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_312550",
+    "text": "Confirmed fraud case \u2014 Amount: $390.00, Product type: W, Card network: mastercard, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_588435",
+    "text": "Confirmed fraud case \u2014 Amount: $113.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_471784",
+    "text": "Confirmed fraud case \u2014 Amount: $66.52, Product type: C, Card network: visa, Card type: credit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_35926",
+    "text": "Confirmed fraud case \u2014 Amount: $56.50, Product type: W, Card network: mastercard, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_10887",
+    "text": "Confirmed fraud case \u2014 Amount: $13.05, Product type: C, Card network: visa, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_505936",
+    "text": "Confirmed fraud case \u2014 Amount: $171.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_152053",
+    "text": "Confirmed fraud case \u2014 Amount: $115.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_55638",
+    "text": "Confirmed fraud case \u2014 Amount: $26.59, Product type: C, Card network: mastercard, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_151990",
+    "text": "Confirmed fraud case \u2014 Amount: $411.95, Product type: W, Card network: mastercard, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_554916",
+    "text": "Confirmed fraud case \u2014 Amount: $200.00, Product type: R, Card network: mastercard, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_448901",
+    "text": "Confirmed fraud case \u2014 Amount: $24.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_78398",
+    "text": "Confirmed fraud case \u2014 Amount: $59.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_389947",
+    "text": "Confirmed fraud case \u2014 Amount: $774.00, Product type: W, Card network: visa, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_273074",
+    "text": "Confirmed fraud case \u2014 Amount: $55.22, Product type: C, Card network: visa, Card type: credit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_29909",
+    "text": "Confirmed fraud case \u2014 Amount: $450.00, Product type: H, Card network: mastercard, Card type: credit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_71157",
+    "text": "Confirmed fraud case \u2014 Amount: $15.57, Product type: C, Card network: mastercard, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_103700",
+    "text": "Confirmed fraud case \u2014 Amount: $55.38, Product type: C, Card network: mastercard, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_408058",
+    "text": "Confirmed fraud case \u2014 Amount: $58.95, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_161981",
+    "text": "Confirmed fraud case \u2014 Amount: $30.55, Product type: C, Card network: visa, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_27594",
+    "text": "Confirmed fraud case \u2014 Amount: $39.41, Product type: C, Card network: mastercard, Card type: debit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_212263",
+    "text": "Confirmed fraud case \u2014 Amount: $22.91, Product type: C, Card network: mastercard, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_135149",
+    "text": "Confirmed fraud case \u2014 Amount: $35.91, Product type: C, Card network: visa, Card type: debit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_309844",
+    "text": "Confirmed fraud case \u2014 Amount: $15.00, Product type: H, Card network: mastercard, Card type: credit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_477815",
+    "text": "Confirmed fraud case \u2014 Amount: $43.53, Product type: C, Card network: mastercard, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_279603",
+    "text": "Confirmed fraud case \u2014 Amount: $57.95, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_82547",
+    "text": "Confirmed fraud case \u2014 Amount: $32.36, Product type: C, Card network: visa, Card type: debit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_556507",
+    "text": "Confirmed fraud case \u2014 Amount: $49.00, Product type: W, Card network: mastercard, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_174139",
+    "text": "Confirmed fraud case \u2014 Amount: $50.00, Product type: H, Card network: visa, Card type: credit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_124863",
+    "text": "Confirmed fraud case \u2014 Amount: $30.95, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_491874",
+    "text": "Confirmed fraud case \u2014 Amount: $171.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_431551",
+    "text": "Confirmed fraud case \u2014 Amount: $86.32, Product type: C, Card network: mastercard, Card type: debit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_466478",
+    "text": "Confirmed fraud case \u2014 Amount: $114.05, Product type: C, Card network: mastercard, Card type: credit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_58387",
+    "text": "Confirmed fraud case \u2014 Amount: $36.73, Product type: C, Card network: visa, Card type: debit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_234265",
+    "text": "Confirmed fraud case \u2014 Amount: $34.10, Product type: C, Card network: visa, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_155940",
+    "text": "Confirmed fraud case \u2014 Amount: $92.00, Product type: W, Card network: visa, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_558122",
+    "text": "Confirmed fraud case \u2014 Amount: $49.00, Product type: W, Card network: visa, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_201523",
+    "text": "Confirmed fraud case \u2014 Amount: $82.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_315723",
+    "text": "Confirmed fraud case \u2014 Amount: $125.00, Product type: R, Card network: visa, Card type: debit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_218053",
+    "text": "Confirmed fraud case \u2014 Amount: $27.79, Product type: C, Card network: mastercard, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_185984",
+    "text": "Confirmed fraud case \u2014 Amount: $110.54, Product type: C, Card network: visa, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_15079",
+    "text": "Confirmed fraud case \u2014 Amount: $60.72, Product type: C, Card network: mastercard, Card type: debit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_251731",
+    "text": "Confirmed fraud case \u2014 Amount: $225.00, Product type: R, Card network: visa, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_342268",
+    "text": "Confirmed fraud case \u2014 Amount: $40.00, Product type: S, Card network: visa, Card type: debit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_276275",
+    "text": "Confirmed fraud case \u2014 Amount: $18.37, Product type: C, Card network: visa, Card type: debit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_197505",
+    "text": "Confirmed fraud case \u2014 Amount: $226.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_84094",
+    "text": "Confirmed fraud case \u2014 Amount: $300.00, Product type: H, Card network: visa, Card type: debit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_429517",
+    "text": "Confirmed fraud case \u2014 Amount: $280.00, Product type: W, Card network: mastercard, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_131793",
+    "text": "Confirmed fraud case \u2014 Amount: $23.90, Product type: C, Card network: mastercard, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_14052",
+    "text": "Confirmed fraud case \u2014 Amount: $38.67, Product type: C, Card network: visa, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_403857",
+    "text": "Confirmed fraud case \u2014 Amount: $8.22, Product type: C, Card network: mastercard, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_187313",
+    "text": "Confirmed fraud case \u2014 Amount: $171.00, Product type: W, Card network: visa, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_73688",
+    "text": "Confirmed fraud case \u2014 Amount: $33.81, Product type: C, Card network: visa, Card type: debit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_240036",
+    "text": "Confirmed fraud case \u2014 Amount: $59.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_216570",
+    "text": "Confirmed fraud case \u2014 Amount: $77.00, Product type: W, Card network: mastercard, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_233724",
+    "text": "Confirmed fraud case \u2014 Amount: $117.00, Product type: W, Card network: visa, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_263517",
+    "text": "Confirmed fraud case \u2014 Amount: $986.00, Product type: W, Card network: visa, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_357152",
+    "text": "Confirmed fraud case \u2014 Amount: $43.50, Product type: C, Card network: visa, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_398798",
+    "text": "Confirmed fraud case \u2014 Amount: $226.00, Product type: W, Card network: discover, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_191111",
+    "text": "Confirmed fraud case \u2014 Amount: $59.00, Product type: W, Card network: mastercard, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_153033",
+    "text": "Confirmed fraud case \u2014 Amount: $527.00, Product type: W, Card network: visa, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_286426",
+    "text": "Confirmed fraud case \u2014 Amount: $774.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_67677",
+    "text": "Confirmed fraud case \u2014 Amount: $53.52, Product type: C, Card network: visa, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_41262",
+    "text": "Confirmed fraud case \u2014 Amount: $152.16, Product type: C, Card network: mastercard, Card type: credit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_179829",
+    "text": "Confirmed fraud case \u2014 Amount: $200.00, Product type: R, Card network: mastercard, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_313487",
+    "text": "Confirmed fraud case \u2014 Amount: $72.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_553772",
+    "text": "Confirmed fraud case \u2014 Amount: $664.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_324366",
+    "text": "Confirmed fraud case \u2014 Amount: $213.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_326373",
+    "text": "Confirmed fraud case \u2014 Amount: $9.55, Product type: C, Card network: visa, Card type: debit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_428962",
+    "text": "Confirmed fraud case \u2014 Amount: $994.00, Product type: W, Card network: visa, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_203388",
+    "text": "Confirmed fraud case \u2014 Amount: $280.00, Product type: W, Card network: mastercard, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_55454",
+    "text": "Confirmed fraud case \u2014 Amount: $480.00, Product type: H, Card network: mastercard, Card type: credit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_186190",
+    "text": "Confirmed fraud case \u2014 Amount: $116.09, Product type: C, Card network: visa, Card type: debit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_230887",
+    "text": "Confirmed fraud case \u2014 Amount: $20.18, Product type: C, Card network: visa, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_218217",
+    "text": "Confirmed fraud case \u2014 Amount: $171.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_205965",
+    "text": "Confirmed fraud case \u2014 Amount: $28.86, Product type: C, Card network: visa, Card type: credit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_206039",
+    "text": "Confirmed fraud case \u2014 Amount: $97.00, Product type: W, Card network: mastercard, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_176110",
+    "text": "Confirmed fraud case \u2014 Amount: $46.35, Product type: C, Card network: visa, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_236249",
+    "text": "Confirmed fraud case \u2014 Amount: $67.07, Product type: C, Card network: mastercard, Card type: credit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_382537",
+    "text": "Confirmed fraud case \u2014 Amount: $13.65, Product type: C, Card network: visa, Card type: debit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_512713",
+    "text": "Confirmed fraud case \u2014 Amount: $884.00, Product type: W, Card network: visa, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_162562",
+    "text": "Confirmed fraud case \u2014 Amount: $31.00, Product type: W, Card network: mastercard, Card type: debit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_33089",
+    "text": "Confirmed fraud case \u2014 Amount: $19.82, Product type: C, Card network: visa, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_433039",
+    "text": "Confirmed fraud case \u2014 Amount: $445.00, Product type: W, Card network: visa, Card type: credit, Device: unknown/no identity match.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_293190",
+    "text": "Confirmed fraud case \u2014 Amount: $150.00, Product type: H, Card network: visa, Card type: credit, Device: desktop.",
+    "source": "historical_data"
+  },
+  {
+    "id": "case_582809",
+    "text": "Confirmed fraud case \u2014 Amount: $400.00, Product type: R, Card network: visa, Card type: credit, Device: mobile.",
+    "source": "historical_data"
+  }
+]

@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.git/
+.gitignore
+data/raw/
+*.ipynb
+EDA/
+test_payload*.json
+db.py
+generate_test_payload.py
+README.md

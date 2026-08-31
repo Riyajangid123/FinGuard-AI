@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+.env
+data/raw/
+data/processed/*.csv
+!data/processed/rag_knowledge.json
+*.pyc
+test_payload*.json
+db.py
+generate_test_payload.py
+db.py
+test_rag_search.py
+model/
