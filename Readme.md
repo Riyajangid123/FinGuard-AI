@@ -176,3 +176,43 @@ Download `train_transaction.csv` and `train_identity.csv` from the [IEEE-CIS Fra
 
 Create a `.env` file in the project root:
 
+DATABASE_URL=your_postgres_connection_string
+GROQ_API_KEY=your_groq_api_key
+API_SECRET_KEY=choose_a_secret_key
+DASHBOARD_PASSWORD=choose_a_dashboard_password
+RAG_EMBEDDING_MODEL=BAAI/bge-small-en-v1.5
+
+
+**4. Build the pipeline**
+```bash
+python main.py              # ingest, preprocess, train, save model
+python build_rag_index.py   # build the FAISS knowledge base
+```
+
+**5. Run the system**
+```bash
+# Terminal 1
+uvicorn src.api.main:app --reload --reload-dir src --port 8000
+
+# Terminal 2
+streamlit run streamlit_app.py
+```
+
+---
+
+## Future work
+
+- Real-time feature engineering layer (feature store) upstream of the model
+- Threshold and routing values (0.2 / 0.6) tuned against a labeled cost matrix rather than fixed defaults
+- Swap FAISS for a persistent vector database (Qdrant) for multi-instance deployments
+- Multilingual report generation (prompt-level support exists; not yet load-tested across languages)
+- Structured logging and basic observability dashboard
+- Per-client API key management instead of a single shared key
+
+---
+
+## Author
+
+Riya Jangid — Data Scientist, Machine Learning & Generative AI
+[LinkedIn](https://linkedin.com/in/riya-jangid) · [GitHub](https://github.com/Riyajangid123)
+
