@@ -2,8 +2,10 @@
 
 A fraud detection and investigation system that combines a trained ML model, SHAP explainability, a RAG knowledge base of historical fraud patterns, and a multi-agent LangGraph pipeline with human-in-the-loop review — not just a model that outputs a probability, but a system that investigates, explains, and routes decisions the way a fraud analyst team actually works.
 
-**Live demo:** 
-**API docs:** 
+**Live demo:** https://finguard-ai-ui.onrender.com
+**API docs:** https://finguard-ai-backend-lh9g.onrender.com/docs
+
+⚠️ Hosted on Render's free tier — services spin down after inactivity. The first request after idle may take 30–60 seconds to respond while the service wakes up. Subsequent requests are fast.
 
 ---
 
