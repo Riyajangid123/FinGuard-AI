@@ -120,6 +120,20 @@ The Streamlit dashboard in this repo represents that analyst-facing review scree
 
 ---
 
+## Screenshots
+
+**Investigation report — SHAP factors, similar past cases, and investigator reasoning:**
+
+![Investigation report](docs/screenshots/investigation_report.png)
+![SHAP chart](docs/screenshots/shap.png)
+
+**Human-in-the-loop review — analyst approves or rejects a flagged transaction:**
+
+![Human review](docs/screenshots/human_review.png)
+
+
+---
+
 ## Project structure
 fraud_intelligence_system/
 ├── src/
